@@ -1,0 +1,4 @@
+Dataset,Records,Retained,Attrition,Attrition_Rate (%)
+Original,1470,1233,237,16.12
+Training,1176,986,190,16.16
+Testing,294,247,47,15.99

@@ -1,0 +1,9 @@
+Metric,Value
+Total Test Records,294.0
+Correct Predictions,254.0
+Incorrect Predictions,40.0
+False Positives,8.0
+False Negatives,32.0
+Overall Error Rate (%),13.60544217687075
+False Positive Rate (%),3.2388663967611335
+False Negative Rate (%),68.08510638297872

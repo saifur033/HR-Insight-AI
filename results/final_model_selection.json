@@ -1,0 +1,13 @@
+{
+    "selected_model": "Logistic Regression",
+    "configuration": "Optimized",
+    "selection_metric": "F1-score",
+    "secondary_metric": "ROC-AUC",
+    "mean_cv_f1": 0.5451386408041035,
+    "mean_cv_roc_auc": 0.8348308087554681,
+    "validation_method": "Stratified 5-Fold",
+    "training_records": 1176,
+    "input_features": 27,
+    "prediction_rule": "Default classifier prediction",
+    "test_data_used": false
+}

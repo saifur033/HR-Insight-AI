@@ -1,0 +1,31 @@
+Feature,Data_Type,Status,Preprocessing
+Age,int64,Excluded,Not used
+BusinessTravel,object,Selected,OneHotEncoder
+DailyRate,int64,Selected,StandardScaler
+Department,object,Selected,OneHotEncoder
+DistanceFromHome,int64,Selected,StandardScaler
+Education,int64,Selected,StandardScaler
+EducationField,object,Selected,OneHotEncoder
+EnvironmentSatisfaction,int64,Selected,StandardScaler
+Gender,object,Excluded,Not used
+HourlyRate,int64,Selected,StandardScaler
+JobInvolvement,int64,Selected,StandardScaler
+JobLevel,int64,Selected,StandardScaler
+JobRole,object,Selected,OneHotEncoder
+JobSatisfaction,int64,Selected,StandardScaler
+MaritalStatus,object,Excluded,Not used
+MonthlyIncome,int64,Selected,StandardScaler
+MonthlyRate,int64,Selected,StandardScaler
+NumCompaniesWorked,int64,Selected,StandardScaler
+OverTime,object,Selected,OneHotEncoder
+PercentSalaryHike,int64,Selected,StandardScaler
+PerformanceRating,int64,Selected,StandardScaler
+RelationshipSatisfaction,int64,Selected,StandardScaler
+StockOptionLevel,int64,Selected,StandardScaler
+TotalWorkingYears,int64,Selected,StandardScaler
+TrainingTimesLastYear,int64,Selected,StandardScaler
+WorkLifeBalance,int64,Selected,StandardScaler
+YearsAtCompany,int64,Selected,StandardScaler
+YearsInCurrentRole,int64,Selected,StandardScaler
+YearsSinceLastPromotion,int64,Selected,StandardScaler
+YearsWithCurrManager,int64,Selected,StandardScaler

@@ -1,0 +1,17 @@
+{
+    "dataset_name": "IBM HR Analytics",
+    "dataset_source": "Kaggle",
+    "total_rows": 1470,
+    "total_columns": 35,
+    "numerical_columns": 26,
+    "categorical_columns": 9,
+    "target_variable": "Attrition",
+    "problem_type": "Binary Classification",
+    "retained_employees": 1233,
+    "attrition_employees": 237,
+    "attrition_rate": 16.12,
+    "missing_values": 0,
+    "duplicate_rows": 0,
+    "dataset_fingerprint": "a5c31e38bd7fafc9bc333884eb181b06b41b8e5e488e8f7ccb27199fb3be7659",
+    "validation_status": "PASSED"
+}

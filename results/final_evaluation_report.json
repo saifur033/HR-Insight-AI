@@ -1,0 +1,40 @@
+{
+    "selected_model": "Logistic Regression",
+    "configuration": "Optimized",
+    "evaluation_method": "Reserved 20% Holdout",
+    "training_records": 1176,
+    "test_records": 294,
+    "input_features": 27,
+    "positive_class": "Attrition",
+    "prediction_rule": "Default classifier prediction",
+    "metrics": {
+        "Accuracy": 0.8639455782312925,
+        "Precision": 0.6521739130434783,
+        "Recall": 0.3191489361702128,
+        "F1-score": 0.42857142857142855,
+        "Balanced Accuracy": 0.6433801361013007,
+        "Specificity": 0.9676113360323887,
+        "ROC-AUC": 0.7881815832543717,
+        "Average Precision": 0.555574241903826
+    },
+    "dummy_baseline": {
+        "Accuracy": 0.8401360544217688,
+        "Precision": 0.0,
+        "Recall": 0.0,
+        "F1-score": 0.0,
+        "Balanced Accuracy": 0.5,
+        "Specificity": 1.0,
+        "ROC-AUC": 0.5,
+        "Average Precision": 0.1598639455782313
+    },
+    "confusion_matrix": {
+        "true_negative": 239,
+        "false_positive": 8,
+        "false_negative": 32,
+        "true_positive": 15
+    },
+    "total_errors": 40,
+    "bootstrap_resamples": 2000,
+    "confidence_level": 0.95,
+    "test_data_used_for_tuning": false
+}
