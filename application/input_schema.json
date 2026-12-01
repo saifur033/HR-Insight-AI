@@ -1,0 +1,209 @@
+{
+    "BusinessTravel": {
+        "type": "categorical",
+        "options": [
+            "Non-Travel",
+            "Travel_Frequently",
+            "Travel_Rarely"
+        ],
+        "default": "Travel_Rarely"
+    },
+    "DailyRate": {
+        "type": "numerical",
+        "minimum": 103,
+        "maximum": 1499,
+        "default": 800,
+        "integer": true
+    },
+    "Department": {
+        "type": "categorical",
+        "options": [
+            "Human Resources",
+            "Research & Development",
+            "Sales"
+        ],
+        "default": "Research & Development"
+    },
+    "DistanceFromHome": {
+        "type": "numerical",
+        "minimum": 1,
+        "maximum": 29,
+        "default": 7,
+        "integer": true
+    },
+    "Education": {
+        "type": "numerical",
+        "minimum": 1,
+        "maximum": 5,
+        "default": 3,
+        "integer": true
+    },
+    "EducationField": {
+        "type": "categorical",
+        "options": [
+            "Human Resources",
+            "Life Sciences",
+            "Marketing",
+            "Medical",
+            "Other",
+            "Technical Degree"
+        ],
+        "default": "Life Sciences"
+    },
+    "EnvironmentSatisfaction": {
+        "type": "numerical",
+        "minimum": 1,
+        "maximum": 4,
+        "default": 3,
+        "integer": true
+    },
+    "HourlyRate": {
+        "type": "numerical",
+        "minimum": 30,
+        "maximum": 100,
+        "default": 66,
+        "integer": true
+    },
+    "JobInvolvement": {
+        "type": "numerical",
+        "minimum": 1,
+        "maximum": 4,
+        "default": 3,
+        "integer": true
+    },
+    "JobLevel": {
+        "type": "numerical",
+        "minimum": 1,
+        "maximum": 5,
+        "default": 2,
+        "integer": true
+    },
+    "JobRole": {
+        "type": "categorical",
+        "options": [
+            "Healthcare Representative",
+            "Human Resources",
+            "Laboratory Technician",
+            "Manager",
+            "Manufacturing Director",
+            "Research Director",
+            "Research Scientist",
+            "Sales Executive",
+            "Sales Representative"
+        ],
+        "default": "Sales Executive"
+    },
+    "JobSatisfaction": {
+        "type": "numerical",
+        "minimum": 1,
+        "maximum": 4,
+        "default": 3,
+        "integer": true
+    },
+    "MonthlyIncome": {
+        "type": "numerical",
+        "minimum": 1009,
+        "maximum": 19973,
+        "default": 5004,
+        "integer": true
+    },
+    "MonthlyRate": {
+        "type": "numerical",
+        "minimum": 2094,
+        "maximum": 26999,
+        "default": 14373,
+        "integer": true
+    },
+    "NumCompaniesWorked": {
+        "type": "numerical",
+        "minimum": 0,
+        "maximum": 9,
+        "default": 2,
+        "integer": true
+    },
+    "OverTime": {
+        "type": "categorical",
+        "options": [
+            "No",
+            "Yes"
+        ],
+        "default": "No"
+    },
+    "PercentSalaryHike": {
+        "type": "numerical",
+        "minimum": 11,
+        "maximum": 25,
+        "default": 14,
+        "integer": true
+    },
+    "PerformanceRating": {
+        "type": "numerical",
+        "minimum": 3,
+        "maximum": 4,
+        "default": 3,
+        "integer": true
+    },
+    "RelationshipSatisfaction": {
+        "type": "numerical",
+        "minimum": 1,
+        "maximum": 4,
+        "default": 3,
+        "integer": true
+    },
+    "StockOptionLevel": {
+        "type": "numerical",
+        "minimum": 0,
+        "maximum": 3,
+        "default": 1,
+        "integer": true
+    },
+    "TotalWorkingYears": {
+        "type": "numerical",
+        "minimum": 0,
+        "maximum": 40,
+        "default": 10,
+        "integer": true
+    },
+    "TrainingTimesLastYear": {
+        "type": "numerical",
+        "minimum": 0,
+        "maximum": 6,
+        "default": 3,
+        "integer": true
+    },
+    "WorkLifeBalance": {
+        "type": "numerical",
+        "minimum": 1,
+        "maximum": 4,
+        "default": 3,
+        "integer": true
+    },
+    "YearsAtCompany": {
+        "type": "numerical",
+        "minimum": 0,
+        "maximum": 37,
+        "default": 5,
+        "integer": true
+    },
+    "YearsInCurrentRole": {
+        "type": "numerical",
+        "minimum": 0,
+        "maximum": 17,
+        "default": 3,
+        "integer": true
+    },
+    "YearsSinceLastPromotion": {
+        "type": "numerical",
+        "minimum": 0,
+        "maximum": 15,
+        "default": 1,
+        "integer": true
+    },
+    "YearsWithCurrManager": {
+        "type": "numerical",
+        "minimum": 0,
+        "maximum": 17,
+        "default": 3,
+        "integer": true
+    }
+}
