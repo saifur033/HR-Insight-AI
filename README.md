@@ -85,7 +85,29 @@ Both the original and cleaned datasets are included in the repository.
 
 ## Hypothesis Testing
 
-The revised academic notebook includes an exploratory Pearson chi-square test of independence between overtime and attrition (without continuity correction). H0: the variables are independent; H1: they are associated. The notebook computes the statistic, p-value and Cramer's V directly from the dataset. This analysis does not establish causality and is not used for model selection.
+An exploratory Pearson chi-square test of independence (without continuity correction) examines the association between overtime and employee attrition.
+
+- **H0:** Overtime and attrition are independent.
+- **H1:** Overtime and attrition are associated.
+- **Significance level:** 0.05.
+
+| Overtime | Retained | Attrition | Total |
+|---|---:|---:|---:|
+| No | 944 | 110 | 1,054 |
+| Yes | 289 | 127 | 416 |
+| Total | 1,233 | 237 | 1,470 |
+
+| Statistical measure | Result |
+|---|---:|
+| Pearson chi-square | 89.043879 |
+| Degrees of freedom | 1 |
+| p-value | 3.8615 × 10⁻²¹ |
+| Cramér's V | 0.246118 |
+| Decision | Reject H0 |
+
+The dataset shows a statistically significant association between overtime and attrition. This full-dataset exploratory analysis does not establish causation and was not used for model selection.
+
+[View hypothesis testing results (CSV)](results/hypothesis_test.csv)
 
 ## Exploratory Data Analysis
 
