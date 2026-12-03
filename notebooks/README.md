@@ -1,15 +1,5 @@
-# Research Notebook
+# Academic Research Notebook
 
-The notebook documents the original Google Colab
-research workflow.
+[HR_Insight_AI.ipynb](HR_Insight_AI.ipynb) is the single academic notebook. It contains 38 cells (18 code cells) covering data loading, cleaning, descriptive statistics, exploratory chi-square testing, EDA, dashboard, stratified splitting, preprocessing, Logistic Regression, Decision Tree, KNN, cross-validation, tuning, evaluation, bootstrap intervals and prediction.
 
-Saved outputs and execution counters were removed
-for publication hygiene.
-
-Some cells depend on Google Drive paths and earlier
-project artifacts. The notebook is provided for
-inspection and requires environment configuration
-before complete execution.
-
-A clean-environment end-to-end run of this public
-notebook has not been verified.
+Run from the repository root or notebooks directory after installing the recorded dependencies, or upload the original CSV in Colab. New artifacts are written to `run_outputs/`, separate from archived results. Saved outputs are omitted from the public notebook. The academic source notebook was executed successfully; the repository-specific path adaptation has not been independently rerun.
