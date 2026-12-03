@@ -83,6 +83,10 @@ Both the original and cleaned datasets are included in the repository.
 
 ![Class Distribution](visualizations/01_EDA/class_distribution.png)
 
+## Hypothesis Testing
+
+The revised academic notebook includes an exploratory Pearson chi-square test of independence between overtime and attrition (without continuity correction). H0: the variables are independent; H1: they are associated. The notebook computes the statistic, p-value and Cramer's V directly from the dataset. This analysis does not establish causality and is not used for model selection.
+
 ## Exploratory Data Analysis
 
 ### Department-wise Attrition
@@ -115,7 +119,7 @@ These findings describe observed associations and do not establish causal relati
 
 ## Machine Learning Methodology
 
-```mermaid id="2l7b8r"
+```mermaid
 flowchart TD
     A[IBM HR Analytics Dataset] --> B[Data Validation and Cleaning]
     B --> C[Exploratory Data Analysis]
@@ -332,7 +336,7 @@ Only load Joblib artifacts from trusted sources.
 
 ## Repository Structure
 
-```text id="57zsn8"
+```text
 HR-Insight-AI/
 │
 ├── application/
@@ -415,7 +419,7 @@ The project contains 26 high-resolution research visualizations.
 
 ### 1. Clone the Repository
 
-```bash id="v5ro41"
+```bash
 git clone https://github.com/saifur033/HR-Insight-AI.git
 
 cd HR-Insight-AI
@@ -423,7 +427,7 @@ cd HR-Insight-AI
 
 ### 2. Install Dependencies
 
-```bash id="75a8ki"
+```bash
 pip install -r requirements.txt
 ```
 
@@ -433,11 +437,11 @@ Use the recorded Python and package versions documented in the reproducibility m
 
 Open the following notebook using Jupyter Notebook or Google Colab:
 
-```text id="nkt9md"
+```text
 notebooks/HR_Insight_AI.ipynb
 ```
 
-The notebook originated in Google Colab and may require adjustments to Google Drive paths and intermediate artifact dependencies.
+The revised academic notebook contains 38 cells, including 18 Python code cells. It is designed to run from the repository root or notebooks directory, or in Colab with the original CSV uploaded. It contains the complete classification workflow without report, slide or repository-generation code. Generated artifacts are written to `run_outputs/`, separate from archived results. The academic source notebook ran successfully; the repository-specific path adaptation has not yet been independently executed. Public notebook outputs are cleared.
 
 ### 4. Explore the Prediction Application
 
@@ -461,7 +465,7 @@ The original academic project recorded:
 
 An independent Python subprocess reproduced the recorded saved-model evaluation in the existing research environment.
 
-The project does not claim a verified fresh-environment retraining experiment.
+The revised academic source notebook was also executed against the original dataset, reproducing the eight reported holdout metrics. This does not establish cross-environment reproducibility; the repository-specific path adaptation has not yet been independently executed.
 
 ![Reproducibility](visualizations/02_Methodology/reproducibility.png)
 
