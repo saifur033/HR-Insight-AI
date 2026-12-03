@@ -44,3 +44,6 @@ Thumbs.db
 # Editors
 .vscode/
 .idea/
+
+# Locally regenerated research outputs
+run_outputs/
