@@ -1,16 +1,5 @@
-# Saved Model
+# Saved Models
 
-The selected classifier is **Logistic Regression**.
+The selected classifier is optimized Logistic Regression. This directory contains the baseline and optimized model artifacts and the final selected pipeline. See the main README and model card for evaluation results and limitations.
 
-Configuration: Optimized
-
-The original trained model is maintained in the
-private academic project archive.
-
-Model binaries are not included in this public
-export.
-
-The saved-model evaluation was verified within
-the original recorded software environment.
-
-No model was retrained during repository export.
+Only load Joblib files from trusted sources. These artifacts are for academic demonstration, not operational employment decisions. The original experiment used the dependency versions in `docs/reproducibility.json`.
