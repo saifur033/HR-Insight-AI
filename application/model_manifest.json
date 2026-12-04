@@ -1,0 +1,13 @@
+{
+  "description": "SHA-256 of existing repository artifacts, verified against original research metadata for dataset and final model; other hashes establish deployment identity only.",
+  "sha256": {
+    "data/WA_Fn-UseC_-HR-Employee-Attrition.csv": "a5c31e38bd7fafc9bc333884eb181b06b41b8e5e488e8f7ccb27199fb3be7659",
+    "models/final_selected_model.joblib": "36876d65ae9d2a7529810f569819a43421d005584f745c1a155d69fa75479fea",
+    "models/logistic_regression_optimized.joblib": "36876d65ae9d2a7529810f569819a43421d005584f745c1a155d69fa75479fea",
+    "models/decision_tree_optimized.joblib": "4bcc41856df80c772974590ec3a39d51006472ef822ceb04d2af21f53604c647",
+    "models/knn_optimized.joblib": "f8bd6850b99232cd071886fa38c44dd82fa9c4f2b50001941a7310f438472089",
+    "models/logistic_regression.joblib": "0e8e108151e3cc9744d06477822be1790a212d40831b68cbc356e3b8343c2d83",
+    "models/decision_tree.joblib": "a086adbb99e6550ef5c34d179cdee7eb7815d786e247565a9c1680cfc1740585",
+    "models/knn.joblib": "909bf6e71ebb1eca968b3ae20908ebea37f3e8ee4ff7e31cba335f7e65652e84"
+  }
+}
